@@ -1,0 +1,38 @@
+# ---- Python / venv
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ---- IDE & OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# ---- Notebooks & caches
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+
+# ---- Logs
+logs/
+*.log
+
+# ---- Artifacts & big files (keep repo light)
+# models & arrays
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.safetensors
+
+# allow small curated examples
+!examples/*.csv
+
+# ---- Streamlit
+.streamlit/
